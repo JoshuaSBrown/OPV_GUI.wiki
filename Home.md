@@ -1,5 +1,7 @@
 # Dependencies 
 
+Warning this code is only able to run with python2
+
 ## PyQt4
 
 You will need PyQt

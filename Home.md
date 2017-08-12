@@ -1,4 +1,16 @@
-Welcome to the OPV_GUI wiki!
+# Dependencies 
+
+## PyQt4
+
+You will need PyQt
+
+    pip install pyqt
+
+## PyOpenGL
+
+    pip install pyopengl
+
+## PyQtGraph
 
 To use the OPV gui application you will first need to install pyqtgraph from:
 
